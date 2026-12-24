@@ -78,11 +78,11 @@ Worked with Excel and SQL to support healthcare operational analysis, data manag
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=shaheer-afridi-ds&show_icons=true&hide_border=true&bg_color=171329&title_color=A78BFA&icon_color=C4B5FD&text_color=F1F0F7" />
+<img height="180" src="https://github-stats-extended.vercel.app/api?username=shaheer-afridi-ds&show_icons=true&hide_border=true&bg_color=171329&title_color=A78BFA&icon_color=C4B5FD&text_color=F1F0F7" />
 
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=shaheer-afridi-ds&hide_border=true&background=171329&ring=A78BFA&fire=C4B5FD&currStreakLabel=A78BFA&sideLabels=F1F0F7&dates=B8B2CC" />
+<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=shaheer-afridi-ds&layout=compact&hide_border=true&bg_color=171329&title_color=A78BFA&text_color=F1F0F7" />
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=shaheer-afridi-ds&bg_color=171329&color=C4B5FD&line=A78BFA&point=F1F0F7&area=true&hide_border=true" />
+<img width="95%" src="https://streak-stats.demolab.com/?user=shaheer-afridi-ds&hide_border=true&background=171329&ring=A78BFA&fire=C4B5FD&currStreakLabel=A78BFA&sideLabels=F1F0F7&dates=B8B2CC" />
 
 </div>
 

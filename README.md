@@ -1,96 +1,88 @@
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0B3B60,100:00AEEF&height=180&section=header&text=Shaheer%20Afridi&fontSize=46&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn&desc=Data%20Science%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20Python%20%E2%80%A2%20SQL&descSize=17&descAlignY=56"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:171329,50:251B45,100:171329&height=200&section=header&text=Shaheer%20Afridi&fontSize=42&fontColor=F1F0F7&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%7C%20Python%20%7C%20Analytics%20%7C%20AI%2FML&descAlignY=60&descSize=16" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&width=850&height=55&lines=Learning+Data+Science+through+building;Python+%E2%80%A2+SQL+%E2%80%A2+Problem+Solving;Exploring+Machine+Learning+%26+Artificial+Intelligence;Building+projects.+Improving+consistently.)](https://github.com/shaheer-afridi-ds)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Learning+Data+Science+through+building;Python+%7C+SQL+%7C+Problem+Solving;Exploring+Machine+Learning+%26+AI;Building+projects.+Improving+consistently." />
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About
 
-I'm building my foundation in **Data Science, Artificial Intelligence, and Machine Learning** through coursework, programming practice, and hands-on projects.
+I'm a Data Science undergraduate focused on developing practical skills in programming, data analysis, and software development, with a long-term goal of becoming an AI/ML Engineer.
 
-- 🐍 Working primarily with **Python**
-- 🗃️ Practicing **SQL** and database concepts
-- 💻 Programming background in **C, C++ and Object-Oriented Programming**
-- 🔧 Using **Git & GitHub** for version control
-- 📊 Developing my skills in **Data Analysis**
-- 🤖 Exploring the foundations of **Machine Learning and AI**
-- 🚀 Building projects as I learn
+I believe in learning by building, understanding concepts from the ground up, and applying technical knowledge to real-world problems.
 
----
+## Technical Skills
 
-## ⚡ Tech Stack
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-A78BFA?style=for-the-badge&logo=python&logoColor=171329" />
+  <img src="https://img.shields.io/badge/SQL-251B45?style=for-the-badge&logo=mysql&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/C-C4B5FD?style=for-the-badge&logo=c&logoColor=171329" />
+  <img src="https://img.shields.io/badge/C++-7C3AED?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-251B45?style=for-the-badge&logo=git&logoColor=A78BFA" />
+  <img src="https://img.shields.io/badge/GitHub-171329?style=for-the-badge&logo=github&logoColor=F1F0F7" />
+  <img src="https://img.shields.io/badge/VS_Code-A78BFA?style=for-the-badge&logo=visualstudiocode&logoColor=171329" />
+</p>
 
-<div align="center">
+## Current Focus
 
-### Languages
+- Strengthening Python programming and problem-solving fundamentals.
+- Developing practical SQL and data analytics skills.
+- Working with real-world datasets and analytical workflows.
+- Building a strong foundation in machine learning and AI.
+- Developing practical projects and documenting my progress.
 
-![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=FFD43B)
-![SQL](https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=mysql&logoColor=38BDF8)
-![C](https://img.shields.io/badge/C-0D1117?style=for-the-badge&logo=c&logoColor=A8B9CC)
-![C++](https://img.shields.io/badge/C++-0D1117?style=for-the-badge&logo=cplusplus&logoColor=659AD2)
+## Featured Projects
 
-### Tools
+### 1. Ar Raheem Healthcare Management System
 
-![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF)
-![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=23A8F2)
+A web-based healthcare management application developed for Ar Raheem Healthcare to support day-to-day operational workflows through a centralized system.
 
-</div>
+**Core modules:**
+- Patient registration and management
+- Appointment scheduling
+- Laboratory and ultrasound management
+- Pharmacy and inventory operations
+- Billing and financial management
 
----
+**Technology:** Python · Flask · MySQL · JavaScript
 
-## 🚀 Currently
+[**View Repository →**](https://github.com/shaheer-afridi-ds/Clinic-Management-System)
 
-- Strengthening my **Python fundamentals**
-- Practicing **SQL and database concepts**
-- Improving my **Data Analysis** skills
-- Building projects instead of only following tutorials
-- Preparing for deeper work in **Machine Learning**
-- Documenting my progress publicly on GitHub
+### 2. 100 Days of Python
 
----
+A structured programming journey focused on strengthening Python fundamentals through daily exercises, problem-solving, and small projects.
 
-## 📂 Featured Work
-
-### 🐍 100 Days of Python
-
-A structured Python learning journey where I document exercises, programming challenges, mini-projects, and concepts as I progress.
+**Focus:** Python fundamentals · Logic building · Programming practice
 
 [**View Repository →**](https://github.com/shaheer-afridi-ds/python-100-days-of-code)
 
----
+## Experience & Learning
 
-## 📊 GitHub Activity
+**Data Analytics Intern — Progree**  
+*December 2026 – January 2027*
 
-<div align="center">
+Working through practical data analytics tasks involving exploratory data analysis, data quality, customer segmentation, and dashboard development.
 
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shaheer-afridi-ds&theme=tokyonight" />
+**Business Intelligence Specialist — AR RAHEEM HEALTHCARE**  
+*April 2025 – August 2026*
 
-<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=shaheer-afridi-ds&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🔥 Consistency
-
-<div align="center">
-
-<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shaheer-afridi-ds&theme=tokyonight" />
-
-</div>
+Worked with Excel and SQL to support healthcare operational analysis, data management, reporting, and business intelligence workflows.
 
 ---
 
-## ⏱️ Coding Activity
+## GitHub Statistics
 
 <div align="center">
 
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=shaheer-afridi-ds&theme=tokyonight&utcOffset=5" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=shaheer-afridi-ds&show_icons=true&hide_border=true&bg_color=171329&title_color=A78BFA&icon_color=C4B5FD&text_color=F1F0F7" />
+
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=shaheer-afridi-ds&hide_border=true&background=171329&ring=A78BFA&fire=C4B5FD&currStreakLabel=A78BFA&sideLabels=F1F0F7&dates=B8B2CC" />
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=shaheer-afridi-ds&bg_color=171329&color=C4B5FD&line=A78BFA&point=F1F0F7&area=true&hide_border=true" />
 
 </div>
 
@@ -98,10 +90,8 @@ A structured Python learning journey where I document exercises, programming cha
 
 <div align="center">
 
-### `Learn → Build → Improve`
+**Learn → Build → Analyze → Improve**
 
-<br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00AEEF,50:0B3B60,100:0D1117&height=100&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:171329,50:251B45,100:171329&height=100&section=footer" />
 
 </div>

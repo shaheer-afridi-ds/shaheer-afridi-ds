@@ -81,7 +81,7 @@ Worked with Excel and SQL to support healthcare operational analysis, data manag
 
 <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=shaheer-afridi-ds&layout=compact&hide_border=true&bg_color=171329&title_color=A78BFA&text_color=F1F0F7" />
 
-<img width="95%" src="https://streak-stats.demolab.com/?user=shaheer-afridi-ds&hide_border=true&background=171329&ring=A78BFA&fire=C4B5FD&currStreakLabel=A78BFA&sideLabels=F1F0F7&dates=B8B2CC" />
+<img width="95%" src="https://streak-stats.demolab.com/?user=shaheer-afridi-ds&hide_border=true&background=171329&ring=A78BFA&fire=C4B5FD&currStreakLabel=A78BFA&sideLabels=F1F0F7&currStreakNum=F1F0F7&sideNums=F1F0F7&dates=B8B2CC" />
 
 </div>
 

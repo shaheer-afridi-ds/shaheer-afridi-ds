@@ -1,9 +1,8 @@
-```html
-<div align="center">
+&#x20;\<div align="center">
 
-<img width="100%" src="header.svg" alt="Shaheer Afridi: Data Science, Python, Analytics, AI/ML" />
+\<img width="100%" src="header.svg" alt="Shaheer Afridi: Data Science, Python, Analytics, AI/ML" />
 
-</div>
+\</div>
 
 ---
 
@@ -15,15 +14,7 @@ I believe in learning by building, understanding concepts from the ground up, an
 
 ## Technical Skills
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-A78BFA?style=for-the-badge&logo=python&logoColor=171329" />
-  <img src="https://img.shields.io/badge/SQL-251B45?style=for-the-badge&logo=mysql&logoColor=C4B5FD" />
-  <img src="https://img.shields.io/badge/C-C4B5FD?style=for-the-badge&logo=c&logoColor=171329" />
-  <img src="https://img.shields.io/badge/C++-7C3AED?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-251B45?style=for-the-badge&logo=git&logoColor=A78BFA" />
-  <img src="https://img.shields.io/badge/GitHub-171329?style=for-the-badge&logo=github&logoColor=F1F0F7" />
-  <img src="https://img.shields.io/badge/VS_Code-A78BFA?style=for-the-badge&logo=visualstudiocode&logoColor=171329" />
-</p>
+\<p align="left">   \<img src="[https://img.shields.io/badge/Python-A78BFA?style=for-the-badge&logo=python&logoColor=171329](https://img.shields.io/badge/Python-A78BFA?style=for-the-badge\&logo=python\&logoColor=171329)" />   \<img src="[https://img.shields.io/badge/SQL-251B45?style=for-the-badge&logo=mysql&logoColor=C4B5FD](https://img.shields.io/badge/SQL-251B45?style=for-the-badge\&logo=mysql\&logoColor=C4B5FD)" />   \<img src="[https://img.shields.io/badge/C-C4B5FD?style=for-the-badge&logo=c&logoColor=171329](https://img.shields.io/badge/C-C4B5FD?style=for-the-badge\&logo=c\&logoColor=171329)" />   \<img src="[https://img.shields.io/badge/C++-7C3AED?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-7C3AED?style=for-the-badge\&logo=cplusplus\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Git-251B45?style=for-the-badge&logo=git&logoColor=A78BFA](https://img.shields.io/badge/Git-251B45?style=for-the-badge\&logo=git\&logoColor=A78BFA)" />   \<img src="[https://img.shields.io/badge/GitHub-171329?style=for-the-badge&logo=github&logoColor=F1F0F7](https://img.shields.io/badge/GitHub-171329?style=for-the-badge\&logo=github\&logoColor=F1F0F7)" />   \<img src="[https://img.shields.io/badge/VS_Code-A78BFA?style=for-the-badge&logo=visualstudiocode&logoColor=171329](https://img.shields.io/badge/VS_Code-A78BFA?style=for-the-badge\&logo=visualstudiocode\&logoColor=171329)" /> \</p>
 
 ## Current Focus
 
@@ -39,9 +30,10 @@ I believe in learning by building, understanding concepts from the ground up, an
 
 A web-based healthcare management application developed for Ar Raheem Healthcare to support day-to-day operational workflows through a centralized system.
 
-<img width="100%" src="system.svg" alt="Healthcare system modules connected through a Flask app to a MySQL database" />
+\<img width="100%" src="system.svg" alt="Healthcare system modules connected through a Flask app to a MySQL database" />
 
 **Core modules:**
+
 - Patient registration and management
 - Appointment scheduling
 - Laboratory and ultrasound management
@@ -57,6 +49,7 @@ A web-based healthcare management application developed for Ar Raheem Healthcare
 A data analytics project using the UCI Air Quality Dataset, focused on transforming raw environmental sensor measurements into a structured, analysis-ready dataset.
 
 **Key components:**
+
 - Data cleaning and preprocessing
 - Missing-value analysis and time-aware imputation
 - Imputation tracking and outlier investigation
@@ -78,12 +71,12 @@ A structured programming journey focused on strengthening Python fundamentals th
 
 ## Experience & Learning
 
-**Data Analytics Intern — Progree**  
+**Data Analytics Intern — Progree**
 *December 2026 – January 2027*
 
 Working through practical data analytics tasks involving exploratory data analysis, data quality, customer segmentation, and dashboard development.
 
-**Business Intelligence Specialist — AR RAHEEM HEALTHCARE**  
+**Business Intelligence Specialist — AR RAHEEM HEALTHCARE**
 *April 2025 – August 2026*
 
 Worked with Excel and SQL to support healthcare operational analysis, data management, reporting, and business intelligence workflows.
@@ -92,21 +85,20 @@ Worked with Excel and SQL to support healthcare operational analysis, data manag
 
 ## GitHub Statistics
 
-<div align="center">
+\<div align="center">
 
-<img height="180" src="https://github-stats-extended.vercel.app/api?username=shaheer-afridi-ds&show_icons=true&hide_border=true&bg_color=171329&title_color=A78BFA&icon_color=C4B5FD&text_color=F1F0F7" />
+\<img height="180" src="[https://github-stats-extended.vercel.app/api?username=shaheer-afridi-ds&show_icons=true&hide_border=true&bg_color=171329&title_color=A78BFA&icon_color=C4B5FD&text_color=F1F0F7](https://github-stats-extended.vercel.app/api?username=shaheer-afridi-ds\&show_icons=true\&hide_border=true\&bg_color=171329\&title_color=A78BFA\&icon_color=C4B5FD\&text_color=F1F0F7)" />
 
-<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=shaheer-afridi-ds&layout=compact&hide_border=true&bg_color=171329&title_color=A78BFA&text_color=F1F0F7" />
+\<img height="180" src="[https://github-stats-extended.vercel.app/api/top-langs/?username=shaheer-afridi-ds&layout=compact&hide_border=true&bg_color=171329&title_color=A78BFA&text_color=F1F0F7](https://github-stats-extended.vercel.app/api/top-langs/?username=shaheer-afridi-ds\&layout=compact\&hide_border=true\&bg_color=171329\&title_color=A78BFA\&text_color=F1F0F7)" />
 
-<img width="95%" src="https://streak-stats.demolab.com/?user=shaheer-afridi-ds&hide_border=true&background=171329&ring=A78BFA&fire=C4B5FD&currStreakLabel=A78BFA&sideLabels=F1F0F7&currStreakNum=F1F0F7&sideNums=F1F0F7&dates=B8B2CC" />
+\<img width="95%" src="[https://streak-stats.demolab.com/?user=shaheer-afridi-ds&hide_border=true&background=171329&ring=A78BFA&fire=C4B5FD&currStreakLabel=A78BFA&sideLabels=F1F0F7&currStreakNum=F1F0F7&sideNums=F1F0F7&dates=B8B2CC](https://streak-stats.demolab.com/?user=shaheer-afridi-ds\&hide_border=true\&background=171329\&ring=A78BFA\&fire=C4B5FD\&currStreakLabel=A78BFA\&sideLabels=F1F0F7\&currStreakNum=F1F0F7\&sideNums=F1F0F7\&dates=B8B2CC)" />
 
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-<img width="100%" src="footer.svg" alt="A noisy signal becoming clean" />
+\<img width="100%" src="footer.svg" alt="A noisy signal becoming clean" />
 
-</div>
-```
+\</div>

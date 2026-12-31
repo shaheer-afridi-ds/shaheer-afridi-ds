@@ -1,11 +1,10 @@
- <div align="center">
+<div align="center">
 
 <img width="100%" src="header.svg" alt="Shaheer Afridi: Data Science, Python, Analytics, AI/ML" />
 
 </div>
 
 ---
-
 ## About
 
 I'm a Data Science undergraduate focused on developing practical skills in programming, data analysis, and software development, with a long-term goal of becoming an AI/ML Engineer.

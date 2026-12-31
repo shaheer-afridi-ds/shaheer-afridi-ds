@@ -55,6 +55,8 @@ A web-based healthcare management application developed for Ar Raheem Healthcare
 
 A data analytics project using the UCI Air Quality Dataset, focused on cleaning environmental sensor data and assessing data quality through exploratory analysis.
 
+<img width="100%" src="air-quality.svg" alt="Air quality data analysis pipeline showing raw sensor data, Python data cleaning, missing-value treatment, exploratory analysis, and visualizations" />
+
 **Key components:**
 - Data cleaning and preprocessing
 - Missing-value analysis and imputation
@@ -65,7 +67,7 @@ A data analytics project using the UCI Air Quality Dataset, focused on cleaning 
 
 **Technology:** Python · Pandas · NumPy · Matplotlib · Seaborn · Jupyter Notebook
 
-[**View Repository →**](https://github.com/shaheer-afridi-ds/air-quality-eda-cleaning)
+[**View Repository →**](https://github.com/shaheer-afridi-ds/air-quality-eda-data-cleaning)
 
 ### 3. 100 Days of Python
 

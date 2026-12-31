@@ -1,3 +1,4 @@
+```html
 <div align="center">
 
 <img width="100%" src="header.svg" alt="Shaheer Afridi: Data Science, Python, Analytics, AI/ML" />
@@ -51,7 +52,23 @@ A web-based healthcare management application developed for Ar Raheem Healthcare
 
 [**View Repository →**](https://github.com/shaheer-afridi-ds/Clinic-Management-System)
 
-### 2. 100 Days of Python
+### 2. Air Quality Data Cleaning & Exploratory Data Analysis
+
+A data analytics project using the UCI Air Quality Dataset, focused on transforming raw environmental sensor measurements into a structured, analysis-ready dataset.
+
+**Key components:**
+- Data cleaning and preprocessing
+- Missing-value analysis and time-aware imputation
+- Imputation tracking and outlier investigation
+- Statistical analysis and correlation assessment
+- Temporal pattern analysis and data visualization
+- Data quality and export validation
+
+**Technology:** Python · Pandas · NumPy · Matplotlib · Seaborn · Jupyter Notebook
+
+[**View Repository →**](https://github.com/shaheer-afridi-ds/air-quality-eda-cleaning)
+
+### 3. 100 Days of Python
 
 A structured programming journey focused on strengthening Python fundamentals through daily exercises, problem-solving, and small projects.
 
@@ -92,3 +109,4 @@ Worked with Excel and SQL to support healthcare operational analysis, data manag
 <img width="100%" src="footer.svg" alt="A noisy signal becoming clean" />
 
 </div>
+```
